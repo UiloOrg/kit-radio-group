@@ -6,7 +6,6 @@
 
 - 分类：表单
 - 起始版本：0.1.0
-- 文档：[radio-group](../../../docs/components/radio-group.md)
 
 ## 安装
 
@@ -44,20 +43,20 @@ const options = [
 
 ### 属性
 
-| 属性          | 类型            | 默认值      | 说明           |
-| ------------- | --------------- | ----------- | -------------- |
-| `modelValue?` | `string         | number`     | `—`            | 当前选中值。 |
-| `options?`    | `RadioOption[]` | `—`         | 选项列表。     |
-| `direction?`  | `'horizontal'   | 'vertical'` | `'vertical'`   | 排列方向。   |
-| `disabled?`   | `boolean`       | `false`     | 是否整体禁用。 |
-| `name?`       | `string`        | `—`         | 原生 name。    |
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue?` | `string | number` | `—` | 当前选中值。 |
+| `options?` | `RadioOption[]` | `—` | 选项列表。 |
+| `direction?` | `'horizontal' | 'vertical'` | `'vertical'` | 排列方向。 |
+| `disabled?` | `boolean` | `false` | 是否整体禁用。 |
+| `name?` | `string` | `—` | 原生 name。 |
 
 ### 事件
 
-| 事件                | 参数            | 说明     |
-| ------------------- | --------------- | -------- |
-| `update:modelValue` | `[value: string | number]` | 选中值变化。       |
-| `change`            | `[value: string | number]` | 选中值变化后触发。 |
+| 事件 | 参数 | 说明 |
+| --- | --- | --- |
+| `update:modelValue` | `[value: string | number]` | 选中值变化。 |
+| `change` | `[value: string | number]` | 选中值变化后触发。 |
 
 ## 示例
 
