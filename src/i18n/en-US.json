@@ -1,0 +1,12 @@
+{
+  "meta.title": "Radio Group",
+  "meta.description": "A group of mutually exclusive radio options.",
+  "props.modelValue": "Current value.",
+  "props.options": "Option list.",
+  "props.direction": "Layout direction.",
+  "props.disabled": "Whether disabled.",
+  "props.name": "Native name.",
+  "events.update:modelValue": "Emitted when selected.",
+  "events.change": "Emitted after selection changes.",
+  "examples.BasicDemo": "Basic usage"
+}
