@@ -53,8 +53,7 @@ const select = (option: RadioOption): void => {
 }
 
 .u-radio-group--horizontal {
-  flex-direction: row;
-  flex-wrap: wrap;
+  flex-flow: row wrap;
 }
 
 .u-radio-group__item {
@@ -88,7 +87,7 @@ const select = (option: RadioOption): void => {
 
 .u-radio-group__input:checked + .u-radio-group__dot {
   border-color: var(--uilo-color-action-primary);
-  box-shadow: inset 0 0 0 4px var(--uilo-color-action-primary);
+  box-shadow: var(--uilo-shadow-inset-ring);
 }
 
 .u-radio-group__input:focus-visible + .u-radio-group__dot {

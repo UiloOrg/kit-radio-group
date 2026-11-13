@@ -43,20 +43,20 @@ const options = [
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `modelValue?` | `string | number` | `—` | Current value. |
-| `options?` | `RadioOption[]` | `—` | Option list. |
-| `direction?` | `'horizontal' | 'vertical'` | `'vertical'` | Layout direction. |
-| `disabled?` | `boolean` | `false` | Whether disabled. |
-| `name?` | `string` | `—` | Native name. |
+| Prop          | Type            | Default     | Description       |
+| ------------- | --------------- | ----------- | ----------------- |
+| `modelValue?` | `string         | number`     | `—`               | Current value.    |
+| `options?`    | `RadioOption[]` | `—`         | Option list.      |
+| `direction?`  | `'horizontal'   | 'vertical'` | `'vertical'`      | Layout direction. |
+| `disabled?`   | `boolean`       | `false`     | Whether disabled. |
+| `name?`       | `string`        | `—`         | Native name.      |
 
 ### Events
 
-| Event | Payload | Description |
-| --- | --- | --- |
-| `update:modelValue` | `[value: string | number]` | Emitted when selected. |
-| `change` | `[value: string | number]` | Emitted after selection changes. |
+| Event               | Payload         | Description |
+| ------------------- | --------------- | ----------- |
+| `update:modelValue` | `[value: string | number]`    | Emitted when selected.           |
+| `change`            | `[value: string | number]`    | Emitted after selection changes. |
 
 ## Examples
 
