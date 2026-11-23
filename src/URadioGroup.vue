@@ -54,6 +54,7 @@ const select = (option: RadioOption): void => {
 
 .u-radio-group--horizontal {
   flex-flow: row wrap;
+  gap: var(--uilo-space-6);
 }
 
 .u-radio-group__item {
