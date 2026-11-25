@@ -3,4 +3,4 @@ export type {
   Props as RadioGroupProps,
   Emits as RadioGroupEmits,
   RadioOption,
-} from './radio-group.types';
+} from './URadioGroup.vue';
