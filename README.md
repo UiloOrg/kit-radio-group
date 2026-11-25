@@ -1,22 +1,22 @@
-# URadioGroup 单选组
+# URadioGroup Radio Group
 
-简体中文 | [English](https://github.com/UiloOrg/kit-radio-group/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-radio-group/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-一组互斥的单选项。
+A group of mutually exclusive radio options.
 
-- 分类：表单
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
+- Category：Form
+- Since：0.1.0
+- Repository：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-radio-group
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -35,11 +35,11 @@ const options = [
 <template>
   <div class="radio-group-demo">
     <section class="demo-item">
-      <h3 class="demo-item__title">横排</h3>
+      <h3 class="demo-item__title">Horizontal</h3>
       <URadioGroup v-model="horizontal" direction="horizontal" :options="options" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">纵排</h3>
+      <h3 class="demo-item__title">Vertical</h3>
       <URadioGroup v-model="vertical" direction="vertical" :options="options" />
     </section>
   </div>
@@ -67,37 +67,37 @@ const options = [
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
-### 属性
+### Props
 
-| 属性          | 类型                         | 默认值       | 说明           |
-| ------------- | ---------------------------- | ------------ | -------------- |
-| `modelValue?` | `string \| number`           | `—`          | 当前选中值。   |
-| `options?`    | `RadioOption[]`              | `—`          | 选项列表。     |
-| `direction?`  | `'horizontal' \| 'vertical'` | `'vertical'` | 排列方向。     |
-| `disabled?`   | `boolean`                    | `false`      | 是否整体禁用。 |
-| `name?`       | `string`                     | `—`          | 原生 name。    |
+| Prop          | Type                         | Default      | Description       |
+| ------------- | ---------------------------- | ------------ | ----------------- |
+| `modelValue?` | `string \| number`           | `—`          | Current value.    |
+| `options?`    | `RadioOption[]`              | `—`          | Option list.      |
+| `direction?`  | `'horizontal' \| 'vertical'` | `'vertical'` | Layout direction. |
+| `disabled?`   | `boolean`                    | `false`      | Whether disabled. |
+| `name?`       | `string`                     | `—`          | Native name.      |
 
-### 事件
+### Events
 
-| 事件                | 参数                        | 说明               |
-| ------------------- | --------------------------- | ------------------ |
-| `update:modelValue` | `[value: string \| number]` | 选中值变化。       |
-| `change`            | `[value: string \| number]` | 选中值变化后触发。 |
+| Event               | Payload                     | Description                      |
+| ------------------- | --------------------------- | -------------------------------- |
+| `update:modelValue` | `[value: string \| number]` | Emitted when selected.           |
+| `change`            | `[value: string \| number]` | Emitted after selection changes. |
 
-### 类型定义
+### Type definitions
 
 #### `RadioOption`
 
 单选项。
 
-| 字段        | 类型               | 默认值  | 说明       |
-| ----------- | ------------------ | ------- | ---------- |
-| `label`     | `string`           | `—`     | 可见标签。 |
-| `value`     | `string \| number` | `—`     | 选项值。   |
-| `disabled?` | `boolean`          | `false` | 是否禁用。 |
+| Field       | Type               | Default | Description |
+| ----------- | ------------------ | ------- | ----------- |
+| `label`     | `string`           | `—`     | 可见标签。  |
+| `value`     | `string \| number` | `—`     | 选项值。    |
+| `disabled?` | `boolean`          | `false` | 是否禁用。  |
