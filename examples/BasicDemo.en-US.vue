@@ -6,8 +6,8 @@ import { URadioGroup } from '@uilo/kit-radio-group';
 const horizontal = ref('a');
 const vertical = ref('a');
 const options = [
-  { label: '选项 A', value: 'a' },
-  { label: '选项 B', value: 'b' },
+  { label: 'Option A', value: 'a' },
+  { label: 'Option B', value: 'b' },
 ];
 </script>
 
