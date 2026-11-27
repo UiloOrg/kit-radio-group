@@ -9,6 +9,7 @@ A group of mutually exclusive radio options.
 - Category：Form
 - Since：0.1.0
 - Repository：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
+- Documentation：[uilo.dev/components/radio-group](https://uilo.dev/components/radio-group)
 
 ## Install
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-radio-group
 ```
 
 ## Usage
+
+```ts
+import { URadioGroup } from '@uilo/kit-radio-group';
+```
+
+## Examples
 
 ```vue
 <script setup lang="ts">
@@ -27,8 +34,8 @@ import { URadioGroup } from '@uilo/kit-radio-group';
 const horizontal = ref('a');
 const vertical = ref('a');
 const options = [
-  { label: '选项 A', value: 'a' },
-  { label: '选项 B', value: 'b' },
+  { label: 'Option A', value: 'a' },
+  { label: 'Option B', value: 'b' },
 ];
 </script>
 
@@ -67,10 +74,6 @@ const options = [
 </style>
 ```
 
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
-
 ## API
 
 ### Props
@@ -94,10 +97,10 @@ const options = [
 
 #### `RadioOption`
 
-单选项。
+Radio option.
 
-| Field       | Type               | Default | Description |
-| ----------- | ------------------ | ------- | ----------- |
-| `label`     | `string`           | `—`     | 可见标签。  |
-| `value`     | `string \| number` | `—`     | 选项值。    |
-| `disabled?` | `boolean`          | `false` | 是否禁用。  |
+| Field       | Type               | Default | Description       |
+| ----------- | ------------------ | ------- | ----------------- |
+| `label`     | `string`           | `—`     | Visible label.    |
+| `value`     | `string \| number` | `—`     | Option value.     |
+| `disabled?` | `boolean`          | `false` | Whether disabled. |

@@ -9,6 +9,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
+- 文档：[uilo.dev/zh-CN/components/radio-group](https://uilo.dev/zh-CN/components/radio-group)
 
 ## 安装
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-radio-group
 ```
 
 ## 使用
+
+```ts
+import { URadioGroup } from '@uilo/kit-radio-group';
+```
+
+## 示例
 
 ```vue
 <script setup lang="ts">
@@ -66,10 +73,6 @@ const options = [
 }
 </style>
 ```
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
 
 ## API
 

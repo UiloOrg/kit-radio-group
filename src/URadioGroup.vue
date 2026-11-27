@@ -1,12 +1,22 @@
 <script lang="ts">
-/** 单选项。 */
+/**
+ * 单选项。
+ * @en Radio option.
+ */
 export interface RadioOption {
-  /** 可见标签。 */
+  /**
+   * 可见标签。
+   * @en Visible label.
+   */
   label: string;
-  /** 选项值。 */
+  /**
+   * 选项值。
+   * @en Option value.
+   */
   value: string | number;
   /**
    * 是否禁用。
+   * @en Whether disabled.
    * @default false
    */
   disabled?: boolean;
