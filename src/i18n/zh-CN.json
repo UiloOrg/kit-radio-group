@@ -1,4 +1,10 @@
 {
   "meta.title": "单选组",
-  "meta.description": "一组互斥的单选项。"
+  "meta.description": "一组互斥的单选项，支持受控与非受控、只读、必填、尺寸、按钮外观与自定义选项。",
+  "examples.BasicDemo": "基础用法",
+  "examples.ControlledDemo": "受控与非受控",
+  "examples.StatesDemo": "状态",
+  "examples.SizesDemo": "尺寸",
+  "examples.VariantsDemo": "外观",
+  "examples.CustomOptionDemo": "自定义选项"
 }
