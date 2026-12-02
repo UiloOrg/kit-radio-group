@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as URadioGroup } from './URadioGroup.vue';
 export type {
   Props as RadioGroupProps,

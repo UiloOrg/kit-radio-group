@@ -442,15 +442,15 @@ const options = [
 | ----------------- | ---------------------------- | ------------ | --------------------------------------------- |
 | `modelValue?`     | `RadioGroupValue`            | `—`          | 当前选中值；传入时受控。                      |
 | `defaultValue?`   | `RadioGroupValue`            | `—`          | 非受控时的初始选中值。                        |
-| `options?`        | `RadioOption[]`              | `—`          | 选项列表。                                    |
+| `options?`        | `RadioOption[]`              | `[]`         | 选项列表。                                    |
 | `direction?`      | `'horizontal' \| 'vertical'` | `'vertical'` | 排列方向。                                    |
 | `disabled?`       | `boolean`                    | `false`      | 是否整体禁用。                                |
 | `readonly?`       | `boolean`                    | `false`      | 是否只读；可聚焦但不可更改。                  |
 | `required?`       | `boolean`                    | `false`      | 原生 required。                               |
-| `name?`           | `string`                     | `—`          | 原生 name；未传时自动生成，保证同组键盘行为。 |
+| `name?`           | `string`                     | `''`         | 原生 name；未传时自动生成，保证同组键盘行为。 |
 | `id?`             | `string`                     | `—`          | 根元素 id。                                   |
-| `ariaLabel?`      | `string`                     | `—`          | 可访问名称；无可见分组标题时使用。            |
-| `ariaLabelledby?` | `string`                     | `—`          | 关联可见分组标题的 id。                       |
+| `ariaLabel?`      | `string`                     | `''`         | 可访问名称；无可见分组标题时使用。            |
+| `ariaLabelledby?` | `string`                     | `''`         | 关联可见分组标题的 id。                       |
 | `size?`           | `'sm' \| 'md' \| 'lg'`       | `'md'`       | 尺寸。                                        |
 | `variant?`        | `'default' \| 'button'`      | `'default'`  | 外观；按钮样式适合紧凑的互斥选择。            |
 

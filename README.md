@@ -444,15 +444,15 @@ const options = [
 | ----------------- | ---------------------------- | ------------ | ------------------------------------------------------------ |
 | `modelValue?`     | `RadioGroupValue`            | `—`          | Current selected value; controlled when provided.            |
 | `defaultValue?`   | `RadioGroupValue`            | `—`          | Initial selected value when uncontrolled.                    |
-| `options?`        | `RadioOption[]`              | `—`          | Option list.                                                 |
+| `options?`        | `RadioOption[]`              | `[]`         | Option list.                                                 |
 | `direction?`      | `'horizontal' \| 'vertical'` | `'vertical'` | Layout direction.                                            |
 | `disabled?`       | `boolean`                    | `false`      | Whether the whole group is disabled.                         |
 | `readonly?`       | `boolean`                    | `false`      | Whether readonly; focusable but not changeable.              |
 | `required?`       | `boolean`                    | `false`      | Whether a selection is required.                             |
-| `name?`           | `string`                     | `—`          | Native name; generated automatically when omitted.           |
+| `name?`           | `string`                     | `''`         | Native name; generated automatically when omitted.           |
 | `id?`             | `string`                     | `—`          | Root element id.                                             |
-| `ariaLabel?`      | `string`                     | `—`          | Accessible name used when there is no visible group heading. |
-| `ariaLabelledby?` | `string`                     | `—`          | Id of the visible group heading.                             |
+| `ariaLabel?`      | `string`                     | `''`         | Accessible name used when there is no visible group heading. |
+| `ariaLabelledby?` | `string`                     | `''`         | Id of the visible group heading.                             |
 | `size?`           | `'sm' \| 'md' \| 'lg'`       | `'md'`       | Size.                                                        |
 | `variant?`        | `'default' \| 'button'`      | `'default'`  | Appearance.                                                  |
 
