@@ -321,7 +321,7 @@ defineExpose({ root, focus, blur });
   position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: var(--uilo-control-height-md);
+  min-height: max(var(--uilo-control-height-md), var(--uilo-control-height-touch-min));
   gap: var(--uilo-space-2);
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
@@ -340,13 +340,13 @@ defineExpose({ root, focus, blur });
 }
 
 .u-radio-group--sm .u-radio-group__item {
-  min-height: var(--uilo-control-height-sm);
+  min-height: max(var(--uilo-control-height-sm), var(--uilo-control-height-touch-min));
   gap: var(--uilo-space-1);
   font-size: var(--uilo-font-size-12);
 }
 
 .u-radio-group--lg .u-radio-group__item {
-  min-height: var(--uilo-control-height-lg);
+  min-height: max(var(--uilo-control-height-lg), var(--uilo-control-height-touch-min));
   font-size: var(--uilo-font-size-14);
 }
 
@@ -382,11 +382,6 @@ defineExpose({ root, focus, blur });
 .u-radio-group--lg .u-radio-group__dot {
   width: var(--uilo-size-20);
   height: var(--uilo-size-20);
-}
-
-.u-radio-group__input:focus-visible + .u-radio-group__dot {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
 }
 
 .u-radio-group__item:where(:not(.is-disabled, .is-readonly)):hover .u-radio-group__dot {
@@ -474,10 +469,5 @@ defineExpose({ root, focus, blur });
   border-color: var(--uilo-color-border-default);
   background: var(--uilo-color-bg-subtle);
   color: var(--uilo-color-text-muted);
-}
-
-.u-radio-group--button .u-radio-group__item:has(:where(.u-radio-group__input:focus-visible)) {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
 }
 </style>
