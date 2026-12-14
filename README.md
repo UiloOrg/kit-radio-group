@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-radio-group/blob/main/RE
 
 A group of mutually exclusive radio options with controlled and uncontrolled state, readonly, required, sizes, button appearance and custom options.
 
-- Category：Form
-- Since：0.1.0
-- Repository：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
-- Documentation：[uilo.dev/components/radio-group](https://uilo.dev/components/radio-group)
+- Category: Form
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
+- Documentation: [uiloorg.github.io/kit/components/radio-group](https://uiloorg.github.io/kit/components/radio-group)
 
 ## Install
 
