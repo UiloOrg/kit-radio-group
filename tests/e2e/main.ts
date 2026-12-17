@@ -8,6 +8,8 @@ import SizesDemo from '../../examples/SizesDemo.vue';
 import StatesDemo from '../../examples/StatesDemo.vue';
 import VariantsDemo from '../../examples/VariantsDemo.vue';
 
+import CoverageDemo from './CoverageDemo.vue';
+
 createApp(BasicDemo).mount('#app');
 
 for (const [id, component] of [
@@ -16,6 +18,7 @@ for (const [id, component] of [
   ['sizes', SizesDemo],
   ['variants', VariantsDemo],
   ['custom', CustomOptionDemo],
+  ['coverage', CoverageDemo],
 ] as const) {
   const container = document.createElement('div');
   container.id = id;

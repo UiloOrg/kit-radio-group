@@ -85,3 +85,32 @@ test('radio-group：选择、键盘、状态、尺寸、外观与自定义选项
 
   expect(errors).toEqual([]);
 });
+
+test('radio-group：只读 Home/End 与实例 focus/blur', async ({ page }, testInfo) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('/');
+  await expect(page.locator('#app > *')).not.toHaveCount(0);
+
+  const readonly = page.locator('#states .u-radio-group').nth(2);
+  const inputs = readonly.locator('input');
+  await inputs.nth(0).focus();
+  await page.keyboard.press('End');
+  await expect(inputs.nth(2)).toBeFocused();
+  await page.keyboard.press('Home');
+  await expect(inputs.nth(0)).toBeFocused();
+  await page.keyboard.press('Space');
+  await expect(inputs.nth(0)).toBeChecked();
+  await captureStep(page, testInfo, '09-readonly-home-end', { selector: '#states' });
+
+  const coverage = page.locator('#coverage');
+  const coverageInputs = coverage.locator('#coverage-radio input');
+  await coverage.locator('#coverage-focus').click();
+  await expect(coverageInputs.nth(1)).toBeFocused();
+  await expect(coverageInputs.nth(1)).toBeChecked();
+  await captureStep(page, testInfo, '10-focus-expose', { selector: '#coverage' });
+  await coverage.locator('#coverage-blur').click();
+  await expect(coverageInputs.nth(1)).not.toBeFocused();
+
+  expect(errors).toEqual([]);
+});
