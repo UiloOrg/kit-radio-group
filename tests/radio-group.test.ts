@@ -147,4 +147,49 @@ describe('URadioGroup', () => {
     expect(document.activeElement).not.toBe(wrapper.findAll('input')[1]!.element);
     wrapper.unmount();
   });
+
+  it('只读时 Home 与 End 聚焦首尾可用项并跳过禁用项', async () => {
+    const mixed = [
+      { label: 'A', value: 'a' },
+      { label: 'B', value: 'b', disabled: true },
+      { label: 'C', value: 'c' },
+    ];
+    const wrapper = mount(URadioGroup, {
+      props: { options: mixed, modelValue: 'a', readonly: true },
+      attachTo: document.body,
+    });
+    const inputs = wrapper.findAll('input');
+    (inputs[0]!.element as HTMLInputElement).focus();
+    await inputs[0]!.trigger('keydown', { key: 'End' });
+    expect(document.activeElement).toBe(inputs[2]!.element);
+    await inputs[2]!.trigger('keydown', { key: 'Home' });
+    expect(document.activeElement).toBe(inputs[0]!.element);
+    wrapper.unmount();
+  });
+
+  it('只读时无其他可用项则保持焦点，空格阻止默认行为', () => {
+    const wrapper = mount(URadioGroup, {
+      props: {
+        options: [
+          { label: 'A', value: 'a' },
+          { label: 'B', value: 'b', disabled: true },
+        ],
+        modelValue: 'a',
+        readonly: true,
+      },
+      attachTo: document.body,
+    });
+    const input = wrapper.findAll('input')[0]!;
+    (input.element as HTMLInputElement).focus();
+    input.element.dispatchEvent(
+      new KeyboardEvent('keydown', { key: 'ArrowDown', bubbles: true, cancelable: true }),
+    );
+    expect(document.activeElement).toBe(input.element);
+
+    const space = new KeyboardEvent('keydown', { key: ' ', bubbles: true, cancelable: true });
+    input.element.dispatchEvent(space);
+    expect(space.defaultPrevented).toBe(true);
+    expect(wrapper.emitted('update:modelValue')).toBeUndefined();
+    wrapper.unmount();
+  });
 });
