@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-radio-group/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 一组互斥的单选项，支持受控与非受控、只读、必填、尺寸、按钮外观与自定义选项。
 
 - 分类：表单
