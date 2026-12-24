@@ -12,7 +12,6 @@
 一组互斥的单选项，支持受控与非受控、只读、必填、尺寸、按钮外观与自定义选项。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-radio-group](https://github.com/UiloOrg/kit-radio-group)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/radio-group](https://uiloorg.github.io/kit/zh-CN/components/radio-group)
 
