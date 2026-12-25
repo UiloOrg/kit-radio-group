@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-radio-group",
   "version": "1.0.0",
-  "description": "Uilo base-vue 单选组组件",
+  "description": "Radio group component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
